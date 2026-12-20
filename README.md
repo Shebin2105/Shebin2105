@@ -1,132 +1,98 @@
 <div align="center">
 
 <a href="https://github.com/Shebin2105">
-  <img src="assets/hero-command-deck.svg" alt="Shebin Chinnaraj Sivakumar — Agentic AI &amp; Backend Systems" width="100%" />
+  <img src="assets/header-banner.svg" alt="Shebin Chinnaraj Sivakumar — GenAI Engineer &amp; Backend Developer" width="100%" />
 </a>
 
 <br />
 
 <p align="center">
-  <a href="#01--runtime--manifest"><code>01 · RUNTIME</code></a>
-  &nbsp;·&nbsp;
-  <a href="#02--architecture-stack"><code>02 · STACK</code></a>
-  &nbsp;·&nbsp;
-  <a href="#03--featured-systems"><code>03 · SYSTEMS</code></a>
-  &nbsp;·&nbsp;
-  <a href="#04--active-tracks"><code>04 · RADAR</code></a>
-  &nbsp;·&nbsp;
-  <a href="#05--live-telemetry"><code>05 · TELEMETRY</code></a>
-  &nbsp;·&nbsp;
-  <a href="#06--connect"><code>06 · CONNECT</code></a>
+  <a href="#about-me">About</a>
+  &nbsp;&nbsp;·&nbsp;&nbsp;
+  <a href="#tech-stack">Tech Stack</a>
+  &nbsp;&nbsp;·&nbsp;&nbsp;
+  <a href="#featured-projects">Projects</a>
+  &nbsp;&nbsp;·&nbsp;&nbsp;
+  <a href="#lets-connect">Connect</a>
 </p>
 
 <p align="center">
   <a href="https://www.linkedin.com/in/shebin-sivakumar/">
-    <img src="https://img.shields.io/badge/LINKEDIN-0C121E?style=flat-square&logo=linkedin&logoColor=22D3EE&labelColor=0C121E" alt="LinkedIn" />
-  </a>
-  <a href="mailto:shebin212005@gmail.com">
-    <img src="https://img.shields.io/badge/EMAIL-0C121E?style=flat-square&logo=gmail&logoColor=10B981&labelColor=0C121E" alt="Email" />
-  </a>
-  <a href="https://github.com/Shebin2105?tab=repositories">
-    <img src="https://img.shields.io/badge/REPOSITORIES-0C121E?style=flat-square&logo=github&logoColor=F1F5F9&labelColor=0C121E" alt="GitHub Repositories" />
-  </a>
-  <a href="https://github.com/Shebin2105/FinPilot_GWC">
-    <img src="https://img.shields.io/badge/FLAGSHIP-FINPILOT%20GWC-0C121E?style=flat-square&labelColor=080C14&color=22D3EE" alt="FinPilot GWC" />
-  </a>
-</p>
-
-</div>
-
----
-
-### `01 //` Runtime & Manifest
-
-<div align="center">
-  <img src="assets/agent-runtime-trace.svg" alt="Animated Agent Runtime Trace &amp; Developer Identity Manifest" width="100%" />
-</div>
-
-> Backend developer focused on **production-oriented GenAI engineering** — bounded multi-agent systems, hybrid dense + sparse retrieval, observable execution traces, and deterministic APIs built in **Python** and **Java**.
-
----
-
-### `02 //` Architecture Stack
-
-<div align="center">
-  <img src="assets/system-bento-stack.svg" alt="Four-Layer Production Stack Rack — Agentic LLM, Retrieval &amp; Data, Backend &amp; Quality, Cloud &amp; Delivery" width="100%" />
-</div>
-
----
-
-### `03 //` Featured Systems
-
-<div align="center">
-  <a href="https://github.com/Shebin2105/FinPilot_GWC">
-    <img src="assets/repo-finpilot.svg" alt="FinPilot GWC — Multi-Agent Financial Research Engine" width="100%" />
-  </a>
-</div>
-
-<p align="center">
-  <a href="https://github.com/Shebin2105?tab=repositories">
-    <img src="assets/repo-hybrid-rag.svg" alt="Hybrid RAG System — Dense + BM25 Fusion over ChromaDB" width="49.2%" />
-  </a>
-  <a href="https://github.com/Shebin2105?tab=repositories">
-    <img src="assets/repo-langgraph-flow.svg" alt="LangGraph Agent Workflow — Conditional Routing &amp; Persistent Memory" width="49.2%" />
-  </a>
-</p>
-
-<details>
-<summary><code>▸ ENGINEERING PRINCIPLES &amp; BUILD STANDARDS</code></summary>
-
-<br />
-
-| Principle | How I Apply It |
-| :--- | :--- |
-| **Deterministic math, LLM reasoning** | Numbers, ratios, indicators, and financial models execute in typed Python (`Decimal` / `pandas`) — models interpret verified outputs instead of guessing. |
-| **Evidence-first contracts** | Structured Pydantic v2 schemas enforce source URLs, timestamps, units, and period compatibility across every node boundary. |
-| **Bounded agency** | Hard limits on tool calls, retries, token budgets, concurrency, and review loops prevent runaway graphs and turn partial failures into honest gaps. |
-| **Observable by default** | Distributed span tracing with LangSmith, isolated provider cooldowns, and offline `pytest` regression suites with mocked APIs. |
-| **Clean input boundaries** | Prompt-injection fencing (`<untrusted_*>`), secret redaction in logs, per-agent tool allowlists, and duplicate-call blocking. |
-
-</details>
-
----
-
-### `04 //` Active Tracks
-
-<div align="center">
-  <img src="assets/build-radar.svg" alt="Active R&amp;D Channels — Multi-Agent, Observability, Hybrid RAG, Deep Research, Backend + AWS" width="100%" />
-</div>
-
----
-
-### `05 //` Live Telemetry
-
-<div align="center">
-  <img src="assets/telemetry-board.svg" alt="Self-Hosted GitHub Telemetry Board for Shebin2105" width="100%" />
-</div>
-
-<sub>Self-hosted SVG synced every 12 hours via <code>.github/workflows/update-telemetry.yml</code> — zero external stat services, zero rate-limit outages.</sub>
-
----
-
-### `06 //` Connect
-
-<div align="center">
-  <a href="https://www.linkedin.com/in/shebin-sivakumar/">
-    <img src="https://img.shields.io/badge/LINKEDIN-shebin--sivakumar-0C121E?style=for-the-badge&logo=linkedin&logoColor=22D3EE&labelColor=080C14&color=1E293B" alt="LinkedIn" />
+    <img src="https://img.shields.io/badge/LinkedIn-1A2030?style=flat-square&logo=linkedin&logoColor=A78BFA&labelColor=1A2030" alt="LinkedIn" />
   </a>
   &nbsp;
   <a href="mailto:shebin212005@gmail.com">
-    <img src="https://img.shields.io/badge/GMAIL-shebin212005%40gmail.com-0C121E?style=for-the-badge&logo=gmail&logoColor=10B981&labelColor=080C14&color=1E293B" alt="Gmail" />
+    <img src="https://img.shields.io/badge/Email-1A2030?style=flat-square&logo=gmail&logoColor=FB923C&labelColor=1A2030" alt="Email" />
+  </a>
+  &nbsp;
+  <a href="https://github.com/Shebin2105?tab=repositories">
+    <img src="https://img.shields.io/badge/Repositories-1A2030?style=flat-square&logo=github&logoColor=F8FAFC&labelColor=1A2030" alt="GitHub Repositories" />
+  </a>
+  &nbsp;
+  <a href="https://github.com/Shebin2105/FinPilot_GWC">
+    <img src="https://img.shields.io/badge/Flagship-FinPilot%20GWC-1A2030?style=flat-square&labelColor=141928&color=818CF8" alt="FinPilot GWC" />
+  </a>
+</p>
+
+</div>
+
+<img src="assets/divider.svg" alt="" width="100%" />
+
+## About Me
+
+I'm **Shebin Chinnaraj Sivakumar**, a backend developer and GenAI builder based in Chennai, India. I enjoy turning complex AI ideas—like multi-agent workflows and hybrid search—into clean, testable services using **Python (FastAPI)** and **Java (Spring Boot)**.
+
+- Building **evidence-grounded AI apps** where deterministic code handles the math and LLMs handle reasoning
+- Working across **LangGraph**, **LangChain**, **ChromaDB**, and cloud-ready backend APIs on **AWS**
+- Always open to collaborating on interesting AI products, backend systems, or open-source tools
+
+<img src="assets/divider.svg" alt="" width="100%" />
+
+## Tech Stack
+
+<div align="center">
+  <img src="assets/tech-stack.svg" alt="Tech Stack — AI &amp; Agentic, Data &amp; Retrieval, Backend &amp; Testing, Cloud &amp; Tools" width="100%" />
+</div>
+
+<img src="assets/divider.svg" alt="" width="100%" />
+
+## Featured Projects
+
+<div align="center">
+  <a href="https://github.com/Shebin2105/FinPilot_GWC">
+    <img src="assets/project-finpilot.svg" alt="FinPilot GWC — Multi-Agent Financial Research Backend" width="100%" />
+  </a>
+</div>
+
+<p align="center">
+  <a href="https://github.com/Shebin2105?tab=repositories">
+    <img src="assets/project-hybrid-rag.svg" alt="Hybrid RAG System — Dense + BM25 Fusion over ChromaDB" width="49.2%" />
+  </a>
+  <a href="https://github.com/Shebin2105?tab=repositories">
+    <img src="assets/project-langgraph.svg" alt="LangGraph Agent Workflow — Conditional Routing &amp; Memory" width="49.2%" />
+  </a>
+</p>
+
+<img src="assets/divider.svg" alt="" width="100%" />
+
+## Let's Connect
+
+<div align="center">
+  <a href="https://www.linkedin.com/in/shebin-sivakumar/">
+    <img src="https://img.shields.io/badge/LinkedIn-shebin--sivakumar-1A2030?style=for-the-badge&logo=linkedin&logoColor=A78BFA&labelColor=111522&color=2A3147" alt="LinkedIn" />
+  </a>
+  &nbsp;
+  <a href="mailto:shebin212005@gmail.com">
+    <img src="https://img.shields.io/badge/Email-shebin212005%40gmail.com-1A2030?style=for-the-badge&logo=gmail&logoColor=FB923C&labelColor=111522&color=2A3147" alt="Email" />
   </a>
   &nbsp;
   <a href="https://github.com/Shebin2105">
-    <img src="https://img.shields.io/badge/GITHUB-%40Shebin2105-0C121E?style=for-the-badge&logo=github&logoColor=F8FAFC&labelColor=080C14&color=1E293B" alt="GitHub" />
+    <img src="https://img.shields.io/badge/GitHub-%40Shebin2105-1A2030?style=for-the-badge&logo=github&logoColor=34D399&labelColor=111522&color=2A3147" alt="GitHub" />
   </a>
 </div>
 
 <br />
 
 <div align="center">
-  <img src="assets/signal-footer.svg" alt="EOF — Open to Agentic AI &amp; Backend Collaborations" width="100%" />
+  <img src="assets/footer-banner.svg" alt="Thanks for stopping by — Shebin Chinnaraj Sivakumar" width="100%" />
 </div>

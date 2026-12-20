@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1200 92" width="1200" height="92" role="img" aria-label="Closing Banner — Shebin Chinnaraj Sivakumar">
+  <title>Closing Banner — Shebin Chinnaraj Sivakumar</title>
+  <desc>Warm minimalist closing banner for Shebin&#x27;s GitHub profile</desc>
+  <defs>
+    <linearGradient id="canvasBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0E111B"/>
+      <stop offset="52%" stop-color="#131625"/>
+      <stop offset="100%" stop-color="#181427"/>
+    </linearGradient>
+    <linearGradient id="cardBorder" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#818CF8" stop-opacity="0.40"/>
+      <stop offset="35%" stop-color="#2A3147" stop-opacity="0.92"/>
+      <stop offset="70%" stop-color="#2A3147" stop-opacity="0.92"/>
+      <stop offset="100%" stop-color="#FB7185" stop-opacity="0.30"/>
+    </linearGradient>
+    <linearGradient id="topSheen" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0"/>
+      <stop offset="35%" stop-color="#FFFFFF" stop-opacity="0.14"/>
+      <stop offset="65%" stop-color="#A5B4FC" stop-opacity="0.12"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0"/>
+    </linearGradient>
+    <clipPath id="cardClip"><rect x="1" y="1" width="1198" height="90" rx="18"/></clipPath>
+    <radialGradient id="aura_0" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#818CF8" stop-opacity="0.22"/>
+      <stop offset="50%" stop-color="#818CF8" stop-opacity="0.066"/>
+      <stop offset="100%" stop-color="#818CF8" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="aura_1" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#FB923C" stop-opacity="0.18"/>
+      <stop offset="50%" stop-color="#FB923C" stop-opacity="0.054"/>
+      <stop offset="100%" stop-color="#FB923C" stop-opacity="0"/>
+    </radialGradient>
+    
+    <linearGradient id="ftGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#A78BFA" stop-opacity="0.5"/>
+      <stop offset="50%" stop-color="#38BDF8" stop-opacity="0.5"/>
+      <stop offset="100%" stop-color="#FB923C" stop-opacity="0.5"/>
+    </linearGradient>
+    
+  </defs>
+  <style>
+    .s { font-family: 'Inter', 'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif; }
+    @keyframes flowDash { from { stroke-dashoffset: 32; } to { stroke-dashoffset: 0; } }
+    @keyframes flowDashSlow { from { stroke-dashoffset: 48; } to { stroke-dashoffset: 0; } }
+    @keyframes breathe { 0%, 100% { opacity: 0.55; } 50% { opacity: 1; } }
+    @keyframes floatA { 0%, 100% { transform: translateY(0px); } 50% { transform: translateY(-6px); } }
+    @keyframes floatB { 0%, 100% { transform: translateY(0px); } 50% { transform: translateY(6px); } }
+    @keyframes floatC { 0%, 100% { transform: translateY(-3px); } 50% { transform: translateY(4px); } }
+    .flow { stroke-dasharray: 5 6; animation: flowDash 1.9s linear infinite; }
+    .flow-slow { stroke-dasharray: 6 8; animation: flowDashSlow 3.6s linear infinite; }
+    .breathe { animation: breathe 3.0s ease-in-out infinite; }
+    .floatA { animation: floatA 6.2s ease-in-out infinite; }
+    .floatB { animation: floatB 7.0s ease-in-out infinite; }
+    .floatC { animation: floatC 5.6s ease-in-out infinite; }
+    
+  </style>
+  
+    <g clip-path="url(#cardClip)">
+      <rect x="0" y="0" width="1200" height="92" fill="url(#canvasBg)"/>
+      <circle cx="220" cy="65" r="200" fill="url(#aura_0)"/>
+      <circle cx="980" cy="30" r="200" fill="url(#aura_1)"/>
+      <rect x="340" y="0" width="520" height="2" rx="1" fill="url(#ftGrad)"/>
+      <text x="600" y="42" class="s" font-size="14.5" font-weight="600" fill="#E2E8F0" text-anchor="middle">Thanks for stopping by — always happy to chat about AI apps &amp; backend engineering.</text>
+      <text x="600" y="66" class="s" font-size="11.2" fill="#8B98B3" text-anchor="middle">Shebin Chinnaraj Sivakumar  ·  Chennai, India  ·  2026</text>
+    </g>
+    <rect x="0.75" y="0.75" width="1198.5" height="90.5" rx="18" fill="none" stroke="url(#cardBorder)" stroke-width="1.2"/>
+    
+</svg>

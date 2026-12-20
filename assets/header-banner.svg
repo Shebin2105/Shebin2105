@@ -1,0 +1,208 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1200 385" width="1200" height="385" role="img" aria-label="Shebin Chinnaraj Sivakumar — Profile Banner">
+  <title>Shebin Chinnaraj Sivakumar — Profile Banner</title>
+  <desc>Warm modern animated profile header banner introducing Shebin Chinnaraj Sivakumar, focus areas, and core tech stack</desc>
+  <defs>
+    <linearGradient id="canvasBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0E111B"/>
+      <stop offset="52%" stop-color="#131625"/>
+      <stop offset="100%" stop-color="#181427"/>
+    </linearGradient>
+    <linearGradient id="cardBorder" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#818CF8" stop-opacity="0.40"/>
+      <stop offset="35%" stop-color="#2A3147" stop-opacity="0.92"/>
+      <stop offset="70%" stop-color="#2A3147" stop-opacity="0.92"/>
+      <stop offset="100%" stop-color="#FB7185" stop-opacity="0.30"/>
+    </linearGradient>
+    <linearGradient id="topSheen" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0"/>
+      <stop offset="35%" stop-color="#FFFFFF" stop-opacity="0.14"/>
+      <stop offset="65%" stop-color="#A5B4FC" stop-opacity="0.12"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0"/>
+    </linearGradient>
+    <clipPath id="cardClip"><rect x="1" y="1" width="1198" height="383" rx="18"/></clipPath>
+    
+    <radialGradient id="hAura1" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#6366F1" stop-opacity="0.34"/>
+      <stop offset="48%" stop-color="#6366F1" stop-opacity="0.11"/>
+      <stop offset="100%" stop-color="#6366F1" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="hAura2" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#FB7185" stop-opacity="0.24"/>
+      <stop offset="50%" stop-color="#F59E0B" stop-opacity="0.08"/>
+      <stop offset="100%" stop-color="#FB7185" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="hAura3" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#2DD4BF" stop-opacity="0.22"/>
+      <stop offset="52%" stop-color="#38BDF8" stop-opacity="0.07"/>
+      <stop offset="100%" stop-color="#2DD4BF" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="hAura4" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#A78BFA" stop-opacity="0.16"/>
+      <stop offset="60%" stop-color="#A78BFA" stop-opacity="0.04"/>
+      <stop offset="100%" stop-color="#A78BFA" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="wave1" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#6366F1" stop-opacity="0.16"/>
+      <stop offset="50%" stop-color="#38BDF8" stop-opacity="0.12"/>
+      <stop offset="100%" stop-color="#FB7185" stop-opacity="0.14"/>
+    </linearGradient>
+    <linearGradient id="wave2" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#2DD4BF" stop-opacity="0.10"/>
+      <stop offset="55%" stop-color="#818CF8" stop-opacity="0.12"/>
+      <stop offset="100%" stop-color="#F59E0B" stop-opacity="0.10"/>
+    </linearGradient>
+    <linearGradient id="glassCard" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1E253B" stop-opacity="0.90"/>
+      <stop offset="100%" stop-color="#14192A" stop-opacity="0.82"/>
+    </linearGradient>
+    
+  </defs>
+  <style>
+    .s { font-family: 'Inter', 'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif; }
+    @keyframes flowDash { from { stroke-dashoffset: 32; } to { stroke-dashoffset: 0; } }
+    @keyframes flowDashSlow { from { stroke-dashoffset: 48; } to { stroke-dashoffset: 0; } }
+    @keyframes breathe { 0%, 100% { opacity: 0.55; } 50% { opacity: 1; } }
+    @keyframes floatA { 0%, 100% { transform: translateY(0px); } 50% { transform: translateY(-6px); } }
+    @keyframes floatB { 0%, 100% { transform: translateY(0px); } 50% { transform: translateY(6px); } }
+    @keyframes floatC { 0%, 100% { transform: translateY(-3px); } 50% { transform: translateY(4px); } }
+    .flow { stroke-dasharray: 5 6; animation: flowDash 1.9s linear infinite; }
+    .flow-slow { stroke-dasharray: 6 8; animation: flowDashSlow 3.6s linear infinite; }
+    .breathe { animation: breathe 3.0s ease-in-out infinite; }
+    .floatA { animation: floatA 6.2s ease-in-out infinite; }
+    .floatB { animation: floatB 7.0s ease-in-out infinite; }
+    .floatC { animation: floatC 5.6s ease-in-out infinite; }
+    
+    @keyframes role1 { 0%, 27% { opacity: 1; transform: translateY(0px); } 33%, 94% { opacity: 0; transform: translateY(-5px); } 100% { opacity: 1; transform: translateY(0px); } }
+    @keyframes role2 { 0%, 29% { opacity: 0; transform: translateY(5px); } 35%, 60% { opacity: 1; transform: translateY(0px); } 66%, 100% { opacity: 0; transform: translateY(-5px); } }
+    @keyframes role3 { 0%, 62% { opacity: 0; transform: translateY(5px); } 68%, 93% { opacity: 1; transform: translateY(0px); } 99%, 100% { opacity: 0; transform: translateY(-5px); } }
+    .r1 { animation: role1 9.6s ease-in-out infinite; }
+    .r2 { animation: role2 9.6s ease-in-out infinite; opacity: 0; }
+    .r3 { animation: role3 9.6s ease-in-out infinite; opacity: 0; }
+    
+  </style>
+  
+    <g clip-path="url(#cardClip)">
+      <rect x="0" y="0" width="1200" height="385" fill="url(#canvasBg)"/>
+
+      <!-- Silky animated radial aurora orbs (zero feGaussianBlur dependency) -->
+      <circle cx="965" cy="115" r="290" fill="url(#hAura1)">
+        <animate attributeName="cx" values="965;1015;940;965" dur="14s" repeatCount="indefinite"/>
+        <animate attributeName="cy" values="115;140;98;115" dur="14s" repeatCount="indefinite"/>
+      </circle>
+      <circle cx="1095" cy="295" r="260" fill="url(#hAura2)">
+        <animate attributeName="cx" values="1095;1040;1115;1095" dur="16s" repeatCount="indefinite"/>
+        <animate attributeName="cy" values="295;260;310;295" dur="16s" repeatCount="indefinite"/>
+      </circle>
+      <circle cx="150" cy="360" r="270" fill="url(#hAura3)">
+        <animate attributeName="cx" values="150;220;135;150" dur="18s" repeatCount="indefinite"/>
+      </circle>
+      <circle cx="280" cy="40" r="220" fill="url(#hAura4)"/>
+
+      <!-- Gentle layered silk waves along bottom -->
+      <path d="M 0 318 Q 220 278 460 314 T 920 302 T 1200 322 L 1200 385 L 0 385 Z" fill="url(#wave1)">
+        <animate attributeName="d" dur="12s" repeatCount="indefinite"
+          values="M 0 318 Q 220 278 460 314 T 920 302 T 1200 322 L 1200 385 L 0 385 Z;
+                  M 0 328 Q 240 296 480 304 T 940 320 T 1200 308 L 1200 385 L 0 385 Z;
+                  M 0 318 Q 220 278 460 314 T 920 302 T 1200 322 L 1200 385 L 0 385 Z"/>
+      </path>
+      <path d="M 0 340 Q 280 308 560 338 T 1200 324 L 1200 385 L 0 385 Z" fill="url(#wave2)">
+        <animate attributeName="d" dur="10s" repeatCount="indefinite"
+          values="M 0 340 Q 280 308 560 338 T 1200 324 L 1200 385 L 0 385 Z;
+                  M 0 330 Q 260 352 540 326 T 1200 340 L 1200 385 L 0 385 Z;
+                  M 0 340 Q 280 308 560 338 T 1200 324 L 1200 385 L 0 385 Z"/>
+      </path>
+
+      <!-- Subtle floating ambient dots -->
+      <circle cx="775" cy="70" r="2.2" fill="#A5B4FC" opacity="0.50" class="breathe"/>
+      <circle cx="1142" cy="84" r="2.6" fill="#FDBA74" opacity="0.48" class="breathe" style="animation-delay:1s"/>
+      <circle cx="1126" cy="242" r="2.0" fill="#7DD3FC" opacity="0.42" class="breathe" style="animation-delay:1.8s"/>
+      <circle cx="788" cy="306" r="2.2" fill="#34D399" opacity="0.42" class="breathe" style="animation-delay:0.6s"/>
+
+      <!-- Left Editorial Identity Block -->
+      <rect x="58" y="42" width="282" height="27" rx="13.5" fill="#182034" fill-opacity="0.88" stroke="#2D3652" stroke-width="1"/>
+      <circle cx="73" cy="55.5" r="3.4" fill="#34D399" class="breathe"/>
+      <text x="85" y="59.2" class="s" font-size="11.2" font-weight="600" fill="#CBD5E1">Chennai, India  ·  Open to collaborate</text>
+
+      <text x="58" y="108" class="s" font-size="18" font-weight="500" fill="#A5B4FC">Hi, I'm</text>
+      <text x="56" y="164" class="s" font-size="56" font-weight="800" fill="#F8FAFC" letter-spacing="-0.6">Shebin</text>
+      <text x="58" y="202" class="s" font-size="30" font-weight="700" fill="#B4C6FC" letter-spacing="-0.2">Chinnaraj Sivakumar</text>
+
+      <rect x="58" y="218" width="430" height="32" rx="8" fill="#181F33" fill-opacity="0.78" stroke="#2A334D" stroke-width="1"/>
+      <rect x="58" y="225" width="3.5" height="18" rx="1.75" fill="#818CF8"/>
+      <text x="74" y="238.5" class="s r1" font-size="13.5" font-weight="600" fill="#E2E8F0">GenAI Engineer &amp; Backend Developer</text>
+      <text x="74" y="238.5" class="s r2" font-size="13.5" font-weight="600" fill="#E2E8F0">Python, FastAPI &amp; Spring Boot Builder</text>
+      <text x="74" y="238.5" class="s r3" font-size="13.5" font-weight="600" fill="#E2E8F0">RAG Pipelines &amp; Multi-Agent Workflows</text>
+
+      <text x="58" y="276" class="s" font-size="14.2" fill="#B4BFD2">I build practical AI applications, multi-agent research tools,</text>
+      <text x="58" y="297" class="s" font-size="14.2" fill="#B4BFD2">and clean backend APIs that stay reliable beyond prototypes.</text>
+
+      
+        <rect x="58.0" y="315" width="72" height="29" rx="14.5" fill="#181F33" fill-opacity="0.90" stroke="#38BDF8" stroke-opacity="0.38" stroke-width="1"/>
+        <circle cx="71.0" cy="329.5" r="2.8" fill="#38BDF8" opacity="0.95"/>
+        <text x="80.0" y="333.2" class="s" font-size="11.0" font-weight="600" fill="#E2E8F0">Python</text>
+        
+        <rect x="138.0" y="315" width="75" height="29" rx="14.5" fill="#181F33" fill-opacity="0.90" stroke="#34D399" stroke-opacity="0.38" stroke-width="1"/>
+        <circle cx="151.0" cy="329.5" r="2.8" fill="#34D399" opacity="0.95"/>
+        <text x="160.0" y="333.2" class="s" font-size="11.0" font-weight="600" fill="#E2E8F0">FastAPI</text>
+        
+        <rect x="221.0" y="315" width="62" height="29" rx="14.5" fill="#181F33" fill-opacity="0.90" stroke="#FBBF24" stroke-opacity="0.38" stroke-width="1"/>
+        <circle cx="234.0" cy="329.5" r="2.8" fill="#FBBF24" opacity="0.95"/>
+        <text x="243.0" y="333.2" class="s" font-size="11.0" font-weight="600" fill="#E2E8F0">Java</text>
+        
+        <rect x="291.0" y="315" width="101" height="29" rx="14.5" fill="#181F33" fill-opacity="0.90" stroke="#34D399" stroke-opacity="0.38" stroke-width="1"/>
+        <circle cx="304.0" cy="329.5" r="2.8" fill="#34D399" opacity="0.95"/>
+        <text x="313.0" y="333.2" class="s" font-size="11.0" font-weight="600" fill="#E2E8F0">Spring Boot</text>
+        
+        <rect x="400.0" y="315" width="96" height="29" rx="14.5" fill="#181F33" fill-opacity="0.90" stroke="#A78BFA" stroke-opacity="0.38" stroke-width="1"/>
+        <circle cx="413.0" cy="329.5" r="2.8" fill="#A78BFA" opacity="0.95"/>
+        <text x="422.0" y="333.2" class="s" font-size="11.0" font-weight="600" fill="#E2E8F0">LangGraph</text>
+        
+        <rect x="504.0" y="315" width="93" height="29" rx="14.5" fill="#181F33" fill-opacity="0.90" stroke="#38BDF8" stroke-opacity="0.38" stroke-width="1"/>
+        <circle cx="517.0" cy="329.5" r="2.8" fill="#38BDF8" opacity="0.95"/>
+        <text x="526.0" y="333.2" class="s" font-size="11.0" font-weight="600" fill="#E2E8F0">ChromaDB</text>
+        
+        <rect x="605.0" y="315" width="62" height="29" rx="14.5" fill="#181F33" fill-opacity="0.90" stroke="#FB923C" stroke-opacity="0.38" stroke-width="1"/>
+        <circle cx="618.0" cy="329.5" r="2.8" fill="#FB923C" opacity="0.95"/>
+        <text x="627.0" y="333.2" class="s" font-size="11.0" font-weight="600" fill="#E2E8F0">AWS</text>
+        
+
+      <!-- RIGHT SIDE: 3 Soft Floating Glass Focus Cards -->
+      <circle cx="965" cy="196" r="142" fill="none" stroke="#818CF8" stroke-opacity="0.11" stroke-width="1" stroke-dasharray="4 8">
+        <animateTransform attributeName="transform" type="rotate" from="0 965 196" to="360 965 196" dur="54s" repeatCount="indefinite"/>
+      </circle>
+      <path d="M 960 138 C 905 148, 880 154, 868 160" fill="none" stroke="#A78BFA" stroke-opacity="0.34" stroke-width="1.3" class="flow-slow"/>
+      <path d="M 885 232 C 915 246, 938 250, 960 254" fill="none" stroke="#34D399" stroke-opacity="0.34" stroke-width="1.3" class="flow-slow"/>
+
+      <g class="floatA">
+        <rect x="858" y="66" width="268" height="72" rx="14" fill="url(#glassCard)" stroke="#A78BFA" stroke-opacity="0.42" stroke-width="1.15"/>
+        <rect x="876" y="84" width="36" height="36" rx="10" fill="#A78BFA" fill-opacity="0.16" stroke="#A78BFA" stroke-opacity="0.42" stroke-width="0.9"/>
+        <circle cx="894" cy="102" r="5" fill="#C4B5FD"/>
+        <circle cx="886" cy="94" r="2.2" fill="#E9D5FF"/>
+        <circle cx="902" cy="109" r="2.2" fill="#E9D5FF"/>
+        <text x="926" y="99" class="s" font-size="14.5" font-weight="700" fill="#F8FAFC">AI Applications</text>
+        <text x="926" y="117" class="s" font-size="11.6" fill="#94A3B8">Multi-agent systems &amp; RAG</text>
+      </g>
+
+      <g class="floatB">
+        <rect x="802" y="160" width="268" height="72" rx="14" fill="url(#glassCard)" stroke="#38BDF8" stroke-opacity="0.42" stroke-width="1.15"/>
+        <rect x="820" y="178" width="36" height="36" rx="10" fill="#38BDF8" fill-opacity="0.15" stroke="#38BDF8" stroke-opacity="0.42" stroke-width="0.9"/>
+        <rect x="830" y="187" width="16" height="4.5" rx="2" fill="#7DD3FC"/>
+        <rect x="830" y="194" width="16" height="4.5" rx="2" fill="#38BDF8" opacity="0.85"/>
+        <rect x="830" y="201" width="16" height="4.5" rx="2" fill="#0EA5E9" opacity="0.72"/>
+        <text x="870" y="193" class="s" font-size="14.5" font-weight="700" fill="#F8FAFC">Backend APIs</text>
+        <text x="870" y="211" class="s" font-size="11.6" fill="#94A3B8">FastAPI, Spring Boot &amp; SQL</text>
+      </g>
+
+      <g class="floatC">
+        <rect x="866" y="254" width="268" height="72" rx="14" fill="url(#glassCard)" stroke="#34D399" stroke-opacity="0.42" stroke-width="1.15"/>
+        <rect x="884" y="272" width="36" height="36" rx="10" fill="#34D399" fill-opacity="0.15" stroke="#34D399" stroke-opacity="0.42" stroke-width="0.9"/>
+        <path d="M 895 290 L 900 295 L 910 284" fill="none" stroke="#6EE7B7" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+        <text x="934" y="287" class="s" font-size="14.5" font-weight="700" fill="#F8FAFC">Cloud &amp; Reliability</text>
+        <text x="934" y="305" class="s" font-size="11.6" fill="#94A3B8">AWS, Pydantic v2 &amp; pytest</text>
+      </g>
+
+      <rect x="40" y="0" width="1120" height="2" fill="url(#topSheen)"/>
+    </g>
+    <rect x="0.75" y="0.75" width="1198.5" height="383.5" rx="18" fill="none" stroke="url(#cardBorder)" stroke-width="1.3"/>
+    
+</svg>
