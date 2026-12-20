@@ -51,7 +51,7 @@ I'm **Shebin Chinnaraj Sivakumar**, a backend developer and GenAI builder based 
 ## Tech Stack
 
 <div align="center">
-  <img src="assets/tech-stack.svg" alt="Tech Stack — AI &amp; Agentic, Data &amp; Retrieval, Backend &amp; Testing, Cloud &amp; Tools" width="100%" />
+  <img src="assets/tech-stack.svg" alt="Tech Stack — AI &amp; Agentic, Data &amp; Retrieval, Backend &amp; APIs, Cloud &amp; DevOps, Web &amp; Vision" width="100%" />
 </div>
 
 <img src="assets/divider.svg" alt="" width="100%" />
