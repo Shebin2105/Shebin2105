@@ -16,8 +16,8 @@ Currently deep in the LangGraph + LangChain ecosystem, building multi-agent arch
 profile = {
     "name"      : "Shebin Chinnaraj Sivakumar",
     "focus"     : ["GenAI Engineering", "Agentic AI", "Backend Systems"],
-    "currently" : ["LangGraph agents", "Hybrid RAG", "LLM workflows"],
-    "stack"     : ["Python", "Java", "FastAPI", "Spring Boot"],
+    "currently" : ["LangGraph agents", "LangSmith tracing", "Hybrid RAG"],
+    "stack"     : ["Python", "Java", "FastAPI", "Spring Boot", "AWS"],
     "learning"  : "Always.",
 }
 ```
@@ -29,6 +29,7 @@ profile = {
 #### **AI / ML**
 ![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white)
 ![LangGraph](https://img.shields.io/badge/LangGraph-6366f1?style=for-the-badge&logo=python&logoColor=white)
+![LangSmith](https://img.shields.io/badge/LangSmith-4F46E5?style=for-the-badge&logo=langchain&logoColor=white)
 ![HuggingFace](https://img.shields.io/badge/HuggingFace-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black)
 ![ChromaDB](https://img.shields.io/badge/ChromaDB-FF6B35?style=for-the-badge&logo=databricks&logoColor=white)
 ![Groq](https://img.shields.io/badge/Groq-F54D27?style=for-the-badge&logo=lightning&logoColor=white)
@@ -39,6 +40,9 @@ profile = {
 ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
 ![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
 ![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=spring-boot&logoColor=white)
+
+#### **Cloud**
+![AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge)
 
 #### **Data & Infra**
 ![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=postgresql&logoColor=white)
@@ -63,6 +67,13 @@ profile = {
 
 ---
 
+### 📈 [FinPilot v2 (`FinPilot_GWC`)](https://github.com/Shebin2105/FinPilot_GWC)
+Evidence-grounded, multi-agent financial research backend built with LangGraph, LangChain, FastAPI, and Pydantic. Orchestrates 9 specialized agents — including 5 parallel specialists (Fundamental, Technical, News, Valuation, Risk) — with typed shared state, deterministic Python calculations, bounded tool loops, and citation-validated Markdown + JSON reports.
+
+`LangGraph` · `LangChain` · `FastAPI` · `Pydantic` · `Groq` · `yfinance`
+
+---
+
 ### 🔍 Hybrid RAG System
 Retrieval-augmented generation pipeline using both dense (embedding) and sparse (BM25) retrieval over ChromaDB. Designed for high-relevance document Q&A.
 
@@ -76,12 +87,6 @@ Multi-node agentic pipeline built with LangGraph — includes conditional routin
 `LangGraph` · `LangChain` · `Groq` · `Tavily`
 
 ---
-
-### 📄 PDF RAG Pipeline
-End-to-end pipeline for ingesting, chunking, embedding, and querying PDF documents. Built with a Streamlit UI for interactive Q&A.
-
-`Python` · `LangChain` · `ChromaDB` · `Streamlit` · `HuggingFace`
-
 
 ## 📊 GitHub Stats
 
