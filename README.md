@@ -67,7 +67,7 @@ profile = {
 
 ---
 
-### 📈 [FinPilot v2 (`FinPilot_GWC`)](https://github.com/Shebin2105/FinPilot_GWC)
+### 📈 [FinPilot] (https://github.com/Shebin2105/FinPilot_GWC)
 Evidence-grounded, multi-agent financial research backend built with LangGraph, LangChain, FastAPI, and Pydantic. Orchestrates 9 specialized agents — including 5 parallel specialists (Fundamental, Technical, News, Valuation, Risk) — with typed shared state, deterministic Python calculations, bounded tool loops, and citation-validated Markdown + JSON reports.
 
 `LangGraph` · `LangChain` · `FastAPI` · `Pydantic` · `Groq` · `yfinance`
