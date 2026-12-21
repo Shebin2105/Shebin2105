@@ -1,0 +1,337 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1200 308" width="1200" height="308" font-family="'Inter', 'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" role="img" aria-label="ResearchPilot — Featured Project">
+  <title>ResearchPilot — Featured Project</title>
+  <desc>Midnight Aurora project card for ResearchPilot featuring a flipped left-side nested LangGraph architecture diagram with scoping, supervisor loop, parallel ReAct researchers, compression, and cited Markdown output</desc>
+  <defs>
+    <linearGradient id="rpCanvasBg" x1="100%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#0D121F"/>
+      <stop offset="48%" stop-color="#111829"/>
+      <stop offset="100%" stop-color="#171422"/>
+    </linearGradient>
+    <linearGradient id="rpBorder" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.44"/>
+      <stop offset="35%" stop-color="#28324B" stop-opacity="0.92"/>
+      <stop offset="70%" stop-color="#28324B" stop-opacity="0.92"/>
+      <stop offset="100%" stop-color="#F59E0B" stop-opacity="0.34"/>
+    </linearGradient>
+    <linearGradient id="rpAccentBar" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38BDF8"/>
+      <stop offset="52%" stop-color="#F59E0B"/>
+      <stop offset="100%" stop-color="#FB7185"/>
+    </linearGradient>
+    <linearGradient id="rpSheen" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0"/>
+      <stop offset="38%" stop-color="#FFFFFF" stop-opacity="0.14"/>
+      <stop offset="68%" stop-color="#7DD3FC" stop-opacity="0.12"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0"/>
+    </linearGradient>
+    <pattern id="rpDots" width="22" height="22" patternUnits="userSpaceOnUse">
+      <circle cx="11" cy="11" r="0.9" fill="#334155" opacity="0.40"/>
+    </pattern>
+    <clipPath id="rpClip"><rect x="1" y="1" width="1198" height="306" rx="18"/></clipPath>
+    <clipPath id="rpPanelClip"><rect x="28" y="24" width="592" height="260" rx="14"/></clipPath>
+    <radialGradient id="rpAura0" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.22"/>
+      <stop offset="50%" stop-color="#38BDF8" stop-opacity="0.065"/>
+      <stop offset="100%" stop-color="#38BDF8" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="rpAura1" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#F59E0B" stop-opacity="0.15"/>
+      <stop offset="50%" stop-color="#F59E0B" stop-opacity="0.045"/>
+      <stop offset="100%" stop-color="#F59E0B" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="rpAura2" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#FB7185" stop-opacity="0.14"/>
+      <stop offset="50%" stop-color="#FB7185" stop-opacity="0.04"/>
+      <stop offset="100%" stop-color="#FB7185" stop-opacity="0"/>
+    </radialGradient>
+    <path id="rp_q_cl"    d="M 142 62.0 L 164 62.0" fill="none"/>
+    <path id="rp_cl_br"   d="M 248 62.0 L 266 62.0" fill="none"/>
+    <path id="rp_br_sup"  d="M 326 76 L 326 112" fill="none"/>
+    <path id="rp_thk_sup" d="M 162 126.0 L 245 126.0" fill="none"/>
+    <path id="rp_sup_rc"  d="M 407 126.0 L 442 126.0" fill="none"/>
+    <path id="rp_sup_r0"  d="M 326 140 C 326 149, 147.0 148, 147.0 158" fill="none"/>
+    <path id="rp_sup_r1"  d="M 326 140 C 326 149, 326.0 148, 326.0 158" fill="none"/>
+    <path id="rp_sup_r2"  d="M 326 140 C 326 149, 505.0 148, 505.0 158" fill="none"/>
+    <path id="rp_r_cmp0"  d="M 147.0 196 L 147.0 214 L 143 214 L 143 224" fill="none"/>
+    <path id="rp_r_cmp1"  d="M 326.0 196 L 326.0 214 L 143 214 L 143 224" fill="none"/>
+    <path id="rp_r_cmp2"  d="M 505.0 196 L 505.0 214 L 143 214 L 143 224" fill="none"/>
+    <path id="rp_cmp_rep" d="M 220 239.0 L 248 239.0" fill="none"/>
+    <path id="rp_rep_ui"  d="M 426 239.0 L 454 239.0" fill="none"/>
+  </defs>
+  <style>
+    .s { font-family: 'Inter', 'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif; }
+    @keyframes flowDash { from { stroke-dashoffset: 32; } to { stroke-dashoffset: 0; } }
+    @keyframes flowDashSlow { from { stroke-dashoffset: 48; } to { stroke-dashoffset: 0; } }
+    @keyframes breathe { 0%, 100% { opacity: 0.52; } 50% { opacity: 1; } }
+    .flow { stroke-dasharray: 4 5; animation: flowDash 1.9s linear infinite; }
+    .flow-slow { stroke-dasharray: 5 6; animation: flowDashSlow 3.4s linear infinite; }
+    .breathe { animation: breathe 2.8s ease-in-out infinite; }
+  </style>
+
+  <g clip-path="url(#rpClip)">
+    <rect x="0" y="0" width="1200" height="308" fill="url(#rpCanvasBg)"/>
+    <circle cx="240" cy="146" r="285" fill="url(#rpAura0)"/>
+    <circle cx="520" cy="240" r="220" fill="url(#rpAura1)"/>
+    <circle cx="1095" cy="70" r="230" fill="url(#rpAura2)"/>
+    <rect x="0" y="0" width="1200" height="3" fill="url(#rpAccentBar)" opacity="0.78"/>
+
+    <!-- LEFT ARCHITECTURE PANEL -->
+    <g clip-path="url(#rpPanelClip)">
+      <rect x="28" y="24" width="592" height="260" rx="14" fill="#0B101D" fill-opacity="0.92"/>
+      <rect x="28" y="24" width="592" height="260" fill="url(#rpDots)"/>
+    </g>
+    <rect x="28" y="24" width="592" height="260" rx="14" fill="none" stroke="#23304A" stroke-width="1"/>
+
+    <!-- Nested Supervisor Sub-graph dashed boundary -->
+    <rect x="46" y="94" width="556" height="112" rx="12" fill="#10182B" fill-opacity="0.62" stroke="#38BDF8" stroke-opacity="0.38" stroke-width="1.15" stroke-dasharray="6 4"/>
+    <rect x="58" y="86" width="154" height="16" rx="6" fill="#0E1729" stroke="#38BDF8" stroke-opacity="0.45" stroke-width="0.9"/>
+    <circle cx="69" cy="94" r="2.2" fill="#38BDF8" class="breathe"/>
+    <text x="78" y="97.2" font-size="8.6" font-weight="700" fill="#7DD3FC">Supervisor Sub-graph</text>
+
+    <rect x="488" y="86" width="102" height="16" rx="6" fill="#0E1729" stroke="#F59E0B" stroke-opacity="0.42" stroke-width="0.9"/>
+    <text x="539" y="97.2" font-size="8.2" font-weight="600" fill="#FCD34D" text-anchor="middle">asyncio.gather</text>
+
+    <!-- Connector Lines (rendered behind nodes) -->
+    <use href="#rp_q_cl"    stroke="#38BDF8" stroke-opacity="0.58" stroke-width="1.45" class="flow"/>
+    <use href="#rp_cl_br"   stroke="#FBBF24" stroke-opacity="0.58" stroke-width="1.45" class="flow"/>
+    <use href="#rp_br_sup"  stroke="#2DD4BF" stroke-opacity="0.72" stroke-width="1.5" class="flow"/>
+    <use href="#rp_thk_sup" stroke="#94A3B8" stroke-opacity="0.55" stroke-width="1.25" class="flow-slow"/>
+    <use href="#rp_sup_rc"  stroke="#34D399" stroke-opacity="0.55" stroke-width="1.25" class="flow-slow"/>
+    <use href="#rp_sup_r0"  stroke="#38BDF8" stroke-opacity="0.58" stroke-width="1.4" class="flow"/>
+    <use href="#rp_sup_r1"  stroke="#F59E0B" stroke-opacity="0.58" stroke-width="1.4" class="flow"/>
+    <use href="#rp_sup_r2"  stroke="#FB7185" stroke-opacity="0.58" stroke-width="1.4" class="flow"/>
+    <!-- Subtle solid base rail for collector bus + animated flows -->
+    <path d="M 143 214 L 505 214" fill="none" stroke="#1E2B45" stroke-width="2" opacity="0.75"/>
+    <use href="#rp_r_cmp0"  stroke="#38BDF8" stroke-opacity="0.52" stroke-width="1.25" class="flow"/>
+    <use href="#rp_r_cmp1"  stroke="#F59E0B" stroke-opacity="0.52" stroke-width="1.25" class="flow"/>
+    <use href="#rp_r_cmp2"  stroke="#FB7185" stroke-opacity="0.52" stroke-width="1.25" class="flow"/>
+    <use href="#rp_cmp_rep" stroke="#2DD4BF" stroke-opacity="0.64" stroke-width="1.45" class="flow"/>
+    <use href="#rp_rep_ui"  stroke="#34D399" stroke-opacity="0.65" stroke-width="1.45" class="flow"/>
+
+    <!-- Travelling Particles -->
+    
+      <circle cx="-30" cy="-30" r="4.4" fill="#38BDF8" opacity="0.28">
+        <animateMotion dur="1.7s" begin="0.0s" repeatCount="indefinite" keyPoints="0;1" keyTimes="0;1" calcMode="spline" keySplines="0.4 0 0.6 1">
+          <mpath href="#rp_q_cl"/>
+        </animateMotion>
+      </circle>
+      <circle cx="-30" cy="-30" r="1.9" fill="#F8FAFC" opacity="0.96">
+        <animateMotion dur="1.7s" begin="0.0s" repeatCount="indefinite" keyPoints="0;1" keyTimes="0;1" calcMode="spline" keySplines="0.4 0 0.6 1">
+          <mpath href="#rp_q_cl"/>
+        </animateMotion>
+      </circle>
+      <circle cx="-30" cy="-30" r="4.4" fill="#FBBF24" opacity="0.28">
+        <animateMotion dur="1.7s" begin="-0.45s" repeatCount="indefinite" keyPoints="0;1" keyTimes="0;1" calcMode="spline" keySplines="0.4 0 0.6 1">
+          <mpath href="#rp_cl_br"/>
+        </animateMotion>
+      </circle>
+      <circle cx="-30" cy="-30" r="1.9" fill="#F8FAFC" opacity="0.96">
+        <animateMotion dur="1.7s" begin="-0.45s" repeatCount="indefinite" keyPoints="0;1" keyTimes="0;1" calcMode="spline" keySplines="0.4 0 0.6 1">
+          <mpath href="#rp_cl_br"/>
+        </animateMotion>
+      </circle>
+      <circle cx="-30" cy="-30" r="4.4" fill="#2DD4BF" opacity="0.28">
+        <animateMotion dur="1.5s" begin="-0.85s" repeatCount="indefinite" keyPoints="0;1" keyTimes="0;1" calcMode="spline" keySplines="0.4 0 0.6 1">
+          <mpath href="#rp_br_sup"/>
+        </animateMotion>
+      </circle>
+      <circle cx="-30" cy="-30" r="1.9" fill="#F8FAFC" opacity="0.96">
+        <animateMotion dur="1.5s" begin="-0.85s" repeatCount="indefinite" keyPoints="0;1" keyTimes="0;1" calcMode="spline" keySplines="0.4 0 0.6 1">
+          <mpath href="#rp_br_sup"/>
+        </animateMotion>
+      </circle>
+      <circle cx="-30" cy="-30" r="4.4" fill="#38BDF8" opacity="0.28">
+        <animateMotion dur="1.6s" begin="0.0s" repeatCount="indefinite" keyPoints="0;1" keyTimes="0;1" calcMode="spline" keySplines="0.4 0 0.6 1">
+          <mpath href="#rp_sup_r0"/>
+        </animateMotion>
+      </circle>
+      <circle cx="-30" cy="-30" r="1.9" fill="#F8FAFC" opacity="0.96">
+        <animateMotion dur="1.6s" begin="0.0s" repeatCount="indefinite" keyPoints="0;1" keyTimes="0;1" calcMode="spline" keySplines="0.4 0 0.6 1">
+          <mpath href="#rp_sup_r0"/>
+        </animateMotion>
+      </circle>
+      <circle cx="-30" cy="-30" r="4.4" fill="#F59E0B" opacity="0.28">
+        <animateMotion dur="1.3s" begin="-0.35s" repeatCount="indefinite" keyPoints="0;1" keyTimes="0;1" calcMode="spline" keySplines="0.4 0 0.6 1">
+          <mpath href="#rp_sup_r1"/>
+        </animateMotion>
+      </circle>
+      <circle cx="-30" cy="-30" r="1.9" fill="#F8FAFC" opacity="0.96">
+        <animateMotion dur="1.3s" begin="-0.35s" repeatCount="indefinite" keyPoints="0;1" keyTimes="0;1" calcMode="spline" keySplines="0.4 0 0.6 1">
+          <mpath href="#rp_sup_r1"/>
+        </animateMotion>
+      </circle>
+      <circle cx="-30" cy="-30" r="4.4" fill="#FB7185" opacity="0.28">
+        <animateMotion dur="1.6s" begin="-0.75s" repeatCount="indefinite" keyPoints="0;1" keyTimes="0;1" calcMode="spline" keySplines="0.4 0 0.6 1">
+          <mpath href="#rp_sup_r2"/>
+        </animateMotion>
+      </circle>
+      <circle cx="-30" cy="-30" r="1.9" fill="#F8FAFC" opacity="0.96">
+        <animateMotion dur="1.6s" begin="-0.75s" repeatCount="indefinite" keyPoints="0;1" keyTimes="0;1" calcMode="spline" keySplines="0.4 0 0.6 1">
+          <mpath href="#rp_sup_r2"/>
+        </animateMotion>
+      </circle>
+      <circle cx="-30" cy="-30" r="4.4" fill="#38BDF8" opacity="0.28">
+        <animateMotion dur="1.6s" begin="-0.15s" repeatCount="indefinite" keyPoints="0;1" keyTimes="0;1" calcMode="spline" keySplines="0.4 0 0.6 1">
+          <mpath href="#rp_r_cmp0"/>
+        </animateMotion>
+      </circle>
+      <circle cx="-30" cy="-30" r="1.9" fill="#F8FAFC" opacity="0.96">
+        <animateMotion dur="1.6s" begin="-0.15s" repeatCount="indefinite" keyPoints="0;1" keyTimes="0;1" calcMode="spline" keySplines="0.4 0 0.6 1">
+          <mpath href="#rp_r_cmp0"/>
+        </animateMotion>
+      </circle>
+      <circle cx="-30" cy="-30" r="4.4" fill="#F59E0B" opacity="0.28">
+        <animateMotion dur="2.0s" begin="-0.6s" repeatCount="indefinite" keyPoints="0;1" keyTimes="0;1" calcMode="spline" keySplines="0.4 0 0.6 1">
+          <mpath href="#rp_r_cmp1"/>
+        </animateMotion>
+      </circle>
+      <circle cx="-30" cy="-30" r="1.9" fill="#F8FAFC" opacity="0.96">
+        <animateMotion dur="2.0s" begin="-0.6s" repeatCount="indefinite" keyPoints="0;1" keyTimes="0;1" calcMode="spline" keySplines="0.4 0 0.6 1">
+          <mpath href="#rp_r_cmp1"/>
+        </animateMotion>
+      </circle>
+      <circle cx="-30" cy="-30" r="4.4" fill="#FB7185" opacity="0.28">
+        <animateMotion dur="2.4s" begin="-1.1s" repeatCount="indefinite" keyPoints="0;1" keyTimes="0;1" calcMode="spline" keySplines="0.4 0 0.6 1">
+          <mpath href="#rp_r_cmp2"/>
+        </animateMotion>
+      </circle>
+      <circle cx="-30" cy="-30" r="1.9" fill="#F8FAFC" opacity="0.96">
+        <animateMotion dur="2.4s" begin="-1.1s" repeatCount="indefinite" keyPoints="0;1" keyTimes="0;1" calcMode="spline" keySplines="0.4 0 0.6 1">
+          <mpath href="#rp_r_cmp2"/>
+        </animateMotion>
+      </circle>
+      <circle cx="-30" cy="-30" r="4.4" fill="#2DD4BF" opacity="0.28">
+        <animateMotion dur="1.4s" begin="-0.35s" repeatCount="indefinite" keyPoints="0;1" keyTimes="0;1" calcMode="spline" keySplines="0.4 0 0.6 1">
+          <mpath href="#rp_cmp_rep"/>
+        </animateMotion>
+      </circle>
+      <circle cx="-30" cy="-30" r="1.9" fill="#F8FAFC" opacity="0.96">
+        <animateMotion dur="1.4s" begin="-0.35s" repeatCount="indefinite" keyPoints="0;1" keyTimes="0;1" calcMode="spline" keySplines="0.4 0 0.6 1">
+          <mpath href="#rp_cmp_rep"/>
+        </animateMotion>
+      </circle>
+      <circle cx="-30" cy="-30" r="4.4" fill="#34D399" opacity="0.28">
+        <animateMotion dur="1.4s" begin="-0.8s" repeatCount="indefinite" keyPoints="0;1" keyTimes="0;1" calcMode="spline" keySplines="0.4 0 0.6 1">
+          <mpath href="#rp_rep_ui"/>
+        </animateMotion>
+      </circle>
+      <circle cx="-30" cy="-30" r="1.9" fill="#F8FAFC" opacity="0.96">
+        <animateMotion dur="1.4s" begin="-0.8s" repeatCount="indefinite" keyPoints="0;1" keyTimes="0;1" calcMode="spline" keySplines="0.4 0 0.6 1">
+          <mpath href="#rp_rep_ui"/>
+        </animateMotion>
+      </circle>
+
+    <!-- TIER 1: Scoping Pipeline -->
+    <rect x="46" y="48" width="96" height="28" rx="7" fill="#141C31" stroke="#38BDF8" stroke-opacity="0.65" stroke-width="1.2"/>
+    <circle cx="58" cy="62" r="2.5" fill="#38BDF8" class="breathe"/>
+    <text x="100" y="65.6" font-size="9.9" font-weight="600" fill="#F1F5F9" text-anchor="middle">User Query</text>
+
+    <!-- Diamond Clarification Decision Gate -->
+    <text x="206" y="39.5" font-size="7.4" fill="#94A3B8" text-anchor="middle">ask or skip</text>
+    <polygon points="206,45 248,62 206,79 164,62" fill="#1E1A22" stroke="#FBBF24" stroke-opacity="0.82" stroke-width="1.25"/>
+    <text x="206" y="65.3" font-size="9.3" font-weight="700" fill="#FDE68A" text-anchor="middle">Clarify?</text>
+
+    <!-- Research Brief (directly centered above Supervisor LLM!) -->
+    <rect x="266" y="48" width="120" height="28" rx="7" fill="#12212E" stroke="#2DD4BF" stroke-opacity="0.68" stroke-width="1.2"/>
+    <circle cx="278" cy="62" r="2.5" fill="#2DD4BF" class="breathe" style="animation-delay:0.4s"/>
+    <text x="332" y="65.6" font-size="9.8" font-weight="600" fill="#F1F5F9" text-anchor="middle">Research Brief</text>
+
+    <!-- Top-right streaming badge -->
+    <rect x="480" y="50" width="122" height="24" rx="12" fill="#131B2E" stroke="#26334D" stroke-width="1"/>
+    <circle cx="494" cy="62" r="2.4" fill="#34D399" class="breathe"/>
+    <text x="546" y="65.4" font-size="8.7" font-weight="600" fill="#94A3B8" text-anchor="middle">astream_events</text>
+
+    <!-- TIER 2: think_tool ← Supervisor LLM (center) → ResearchComplete -->
+    <rect x="66" y="112" width="96" height="28" rx="7" fill="#181F30" stroke="#94A3B8" stroke-opacity="0.58" stroke-width="1.05" stroke-dasharray="3 2"/>
+    <text x="114.0" y="129.6" font-size="9.1" font-weight="600" fill="#CBD5E1" text-anchor="middle">think_tool</text>
+
+    <rect x="245" y="112" width="162" height="28" rx="7" fill="#162138" stroke="#38BDF8" stroke-width="1.35"/>
+    <circle cx="259" cy="126" r="2.6" fill="#38BDF8" class="breathe"/>
+    <text x="331" y="129.6" font-size="10.0" font-weight="700" fill="#F8FAFC" text-anchor="middle">Supervisor LLM</text>
+
+    <rect x="442" y="113" width="144" height="26" rx="13" fill="#0F2321" stroke="#34D399" stroke-opacity="0.58" stroke-width="1.05"/>
+    <circle cx="455" cy="126" r="2.4" fill="#34D399" class="breathe" style="animation-delay:0.8s"/>
+    <text x="520" y="129.4" font-size="9.0" font-weight="600" fill="#6EE7B7" text-anchor="middle">ResearchComplete</text>
+
+    <!-- 3 Parallel Researcher Sub-agents -->
+    
+      <rect x="66" y="158" width="162" height="38" rx="8" fill="#13192B" stroke="#38BDF8" stroke-opacity="0.58" stroke-width="1.15"/>
+      <rect x="66" y="158" width="3.5" height="38" rx="1.75" fill="#38BDF8" opacity="0.9"/>
+      <circle cx="81" cy="171.5" r="2.7" fill="#38BDF8" class="breathe" style="animation-delay:0.00s"/>
+      <text x="90" y="175" font-size="9.9" font-weight="700" fill="#F1F5F9">Researcher 1</text>
+      <text x="81" y="188" font-size="8.4" fill="#94A3B8">ReAct · Tavily</text>
+      <circle cx="210" cy="177" r="7.5" fill="none" stroke="#38BDF8" stroke-opacity="0.45" stroke-width="1.2" stroke-dasharray="14 6">
+        <animateTransform attributeName="transform" type="rotate" from="0 210 177" to="360 210 177" dur="3.2s" repeatCount="indefinite"/>
+      </circle>
+      <circle cx="210" cy="177" r="1.8" fill="#38BDF8" opacity="0.85"/>
+      <rect x="245" y="158" width="162" height="38" rx="8" fill="#13192B" stroke="#F59E0B" stroke-opacity="0.58" stroke-width="1.15"/>
+      <rect x="245" y="158" width="3.5" height="38" rx="1.75" fill="#F59E0B" opacity="0.9"/>
+      <circle cx="260" cy="171.5" r="2.7" fill="#F59E0B" class="breathe" style="animation-delay:0.45s"/>
+      <text x="269" y="175" font-size="9.9" font-weight="700" fill="#F1F5F9">Researcher 2</text>
+      <text x="260" y="188" font-size="8.4" fill="#94A3B8">ReAct · Tavily</text>
+      <circle cx="389" cy="177" r="7.5" fill="none" stroke="#F59E0B" stroke-opacity="0.45" stroke-width="1.2" stroke-dasharray="14 6">
+        <animateTransform attributeName="transform" type="rotate" from="0 389 177" to="360 389 177" dur="3.6s" repeatCount="indefinite"/>
+      </circle>
+      <circle cx="389" cy="177" r="1.8" fill="#F59E0B" opacity="0.85"/>
+      <rect x="424" y="158" width="162" height="38" rx="8" fill="#13192B" stroke="#FB7185" stroke-opacity="0.58" stroke-width="1.15"/>
+      <rect x="424" y="158" width="3.5" height="38" rx="1.75" fill="#FB7185" opacity="0.9"/>
+      <circle cx="439" cy="171.5" r="2.7" fill="#FB7185" class="breathe" style="animation-delay:0.90s"/>
+      <text x="448" y="175" font-size="9.9" font-weight="700" fill="#F1F5F9">Researcher 3</text>
+      <text x="439" y="188" font-size="8.4" fill="#94A3B8">ReAct · Tavily</text>
+      <circle cx="568" cy="177" r="7.5" fill="none" stroke="#FB7185" stroke-opacity="0.45" stroke-width="1.2" stroke-dasharray="14 6">
+        <animateTransform attributeName="transform" type="rotate" from="0 568 177" to="360 568 177" dur="4.0s" repeatCount="indefinite"/>
+      </circle>
+      <circle cx="568" cy="177" r="1.8" fill="#FB7185" opacity="0.85"/>
+
+    <!-- TIER 3: Synthesis Pipeline -->
+    <rect x="66" y="224" width="154" height="30" rx="7" fill="#11222A" stroke="#2DD4BF" stroke-opacity="0.65" stroke-width="1.2"/>
+    <circle cx="79" cy="239" r="2.5" fill="#2DD4BF"/>
+    <text x="149" y="242.6" font-size="9.6" font-weight="600" fill="#CCFBF1" text-anchor="middle">Compress Findings</text>
+
+    <rect x="248" y="224" width="178" height="30" rx="7" fill="#132626" stroke="#34D399" stroke-opacity="0.72" stroke-width="1.3"/>
+    <rect x="256" y="231" width="26" height="16" rx="4" fill="#34D399" fill-opacity="0.18" stroke="#34D399" stroke-opacity="0.5" stroke-width="0.8"/>
+    <text x="269" y="242.1" font-size="8.0" font-weight="700" fill="#6EE7B7" text-anchor="middle">[N]</text>
+    <text x="352" y="242.6" font-size="9.8" font-weight="700" fill="#ECFDF5" text-anchor="middle">Cited .md Report</text>
+
+    <rect x="454" y="224" width="132" height="30" rx="7" fill="#151D31" stroke="#38BDF8" stroke-opacity="0.55" stroke-width="1.15"/>
+    <text x="520.0" y="242.6" font-size="9.4" font-weight="600" fill="#BAE6FD" text-anchor="middle">Live Citations UI</text>
+
+    <!-- Panel Bottom Caption Bar -->
+    <text x="48" y="272" font-size="9.4" fill="#7C8AA5">Nested LangGraph state machines</text>
+    <text x="602" y="272" font-size="9.5" font-weight="600" fill="#38BDF8" text-anchor="end">View repository &#x2192;</text>
+
+    <!-- RIGHT COPY & METRICS SECTION -->
+    <rect x="654" y="42" width="178" height="25" rx="6" fill="#38BDF8" fill-opacity="0.12" stroke="#38BDF8" stroke-opacity="0.46" stroke-width="1"/>
+    <polygon points="668,54.5 673,49.5 678,54.5 673,59.5" fill="#7DD3FC" class="breathe"/>
+    <text x="687" y="58.2" font-size="10.2" font-weight="700" fill="#BAE6FD">Multi-Agent Research</text>
+
+    <text x="654" y="108" font-size="33" font-weight="800" fill="#F8FAFC" letter-spacing="-0.4">ResearchPilot</text>
+
+    <text x="654" y="136" font-size="13.4" fill="#B4BFD2">Autonomous research pipeline that clarifies queries, runs parallel</text>
+    <text x="654" y="155" font-size="13.4" fill="#B4BFD2">ReAct web searchers, compresses notes, and writes cited reports.</text>
+
+    
+      <rect x="654" y="182" width="117" height="46" rx="9" fill="#151B2E" stroke="#283149" stroke-width="1"/>
+      <rect x="666" y="182" width="93" height="2.4" rx="1.2" fill="#38BDF8" opacity="0.88"/>
+      <text x="668" y="205" font-size="14.2" font-weight="800" fill="#F8FAFC">2</text>
+      <text x="668" y="219.5" font-size="10.0" font-weight="500" fill="#94A3B8">Sub-graphs</text>
+      <rect x="783" y="182" width="117" height="46" rx="9" fill="#151B2E" stroke="#283149" stroke-width="1"/>
+      <rect x="795" y="182" width="93" height="2.4" rx="1.2" fill="#F59E0B" opacity="0.88"/>
+      <text x="797" y="205" font-size="14.2" font-weight="800" fill="#F8FAFC">3x</text>
+      <text x="797" y="219.5" font-size="10.0" font-weight="500" fill="#94A3B8">Parallel</text>
+      <rect x="912" y="182" width="117" height="46" rx="9" fill="#151B2E" stroke="#283149" stroke-width="1"/>
+      <rect x="924" y="182" width="93" height="2.4" rx="1.2" fill="#FB7185" opacity="0.88"/>
+      <text x="926" y="205" font-size="14.2" font-weight="800" fill="#F8FAFC">4</text>
+      <text x="926" y="219.5" font-size="10.0" font-weight="500" fill="#94A3B8">LLM Roles</text>
+      <rect x="1041" y="182" width="117" height="46" rx="9" fill="#151B2E" stroke="#283149" stroke-width="1"/>
+      <rect x="1053" y="182" width="93" height="2.4" rx="1.2" fill="#2DD4BF" opacity="0.88"/>
+      <text x="1055" y="205" font-size="14.2" font-weight="800" fill="#F8FAFC">[N]</text>
+      <text x="1055" y="219.5" font-size="10.0" font-weight="500" fill="#94A3B8">Cited .md</text>
+
+    <line x1="654" y1="246" x2="1158" y2="246" stroke="#222C42" stroke-width="1"/>
+    <text x="654" y="268" font-size="11.2" fill="#8B98B3">LangGraph  &#x00B7;  LangChain  &#x00B7;  Tavily  &#x00B7;  Tool Calling  &#x00B7;  Pydantic  &#x00B7;  asyncio</text>
+
+    <rect x="44" y="0" width="1112" height="2" fill="url(#rpSheen)"/>
+  </g>
+  <rect x="0.75" y="0.75" width="1198.5" height="306.5" rx="18" fill="none" stroke="url(#rpBorder)" stroke-width="1.3"/>
+</svg>

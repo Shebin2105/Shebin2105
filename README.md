@@ -32,6 +32,10 @@
   <a href="https://github.com/Shebin2105/FinPilot_GWC">
     <img src="https://img.shields.io/badge/Flagship-FinPilot%20GWC-1A2030?style=flat-square&labelColor=141928&color=818CF8" alt="FinPilot GWC" />
   </a>
+  &nbsp;
+  <a href="https://github.com/Shebin2105/ResearchPilot">
+    <img src="https://img.shields.io/badge/Featured-ResearchPilot-1A2030?style=flat-square&labelColor=141928&color=38BDF8" alt="ResearchPilot" />
+  </a>
 </p>
 
 </div>
@@ -64,14 +68,13 @@ I'm **Shebin Chinnaraj Sivakumar**, a backend developer and GenAI builder based 
   </a>
 </div>
 
-<p align="center">
-  <a href="https://github.com/Shebin2105?tab=repositories">
-    <img src="assets/project-hybrid-rag.svg" alt="Hybrid RAG System — Dense + BM25 Fusion over ChromaDB" width="49.2%" />
+<br />
+
+<div align="center">
+  <a href="https://github.com/Shebin2105/ResearchPilot">
+    <img src="assets/project-researchpilot.svg" alt="ResearchPilot — Multi-Agent Web Research Pipeline with Cited Reports" width="100%" />
   </a>
-  <a href="https://github.com/Shebin2105?tab=repositories">
-    <img src="assets/project-langgraph.svg" alt="LangGraph Agent Workflow — Conditional Routing &amp; Memory" width="49.2%" />
-  </a>
-</p>
+</div>
 
 <img src="assets/divider.svg" alt="" width="100%" />
 
